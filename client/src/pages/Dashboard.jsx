@@ -249,7 +249,7 @@ const filteredSheets = useMemo(() => {
         setDateFilter('all');
         setSortBy('shoot-newest');
       }}
-      className="text-sm font-medium text-indigo-600 hover:text-indigo-800"
+      className="text-sm font-medium text-yellow-400 hover:text-yellow-500"
     >
       Clear filters
     </button>
