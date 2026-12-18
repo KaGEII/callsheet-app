@@ -176,7 +176,7 @@ const filteredSheets = useMemo(() => {
       placeholder="Search by location or date..."
       value={search}
       onChange={e => setSearch(e.target.value)}
-      className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm outline-none focus:border-indigo-500"
+      className="w-full rounded-lg border border-slate-300 px-4 py-2.5 text-sm outline-none focus:border-yellow-400"
     />
   </div>
 
@@ -249,7 +249,7 @@ const filteredSheets = useMemo(() => {
         setDateFilter('all');
         setSortBy('shoot-newest');
       }}
-      className="text-sm font-medium text-yellow-400 hover:text-yellow-500"
+      className="text-sm font-medium"
     >
       Clear filters
     </button>
@@ -285,7 +285,7 @@ const filteredSheets = useMemo(() => {
               </p>
               <button
                 onClick={fetchSheets}
-                className="flex items-center gap-2 text-sm text-slate-600 hover:text-indigo-600"
+                className="flex items-center gap-2 text-sm text-slate-600 hover:text-yellow-600"
               >
                 <RefreshCw size={15} /> Refresh
               </button>

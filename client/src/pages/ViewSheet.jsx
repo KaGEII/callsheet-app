@@ -172,9 +172,9 @@ const handleShare = async () => {
               {sheet.scenes.map((scene) => (
                 <div
                   key={scene._id}
-                  className="flex flex-col gap-3 rounded-lg border border-slate-200 p-4 sm:flex-row sm:items-center"
+                  className="flex flex-col gap-3 rounded-lg border border-slate-200 p-4 sm:flex-row sm:items-center bg-yellow-400"
                 >
-                  <div className="min-w-24 font-semibold text-yellow-700">
+                  <div className="min-w-24 font-semibold">
                     {formatTime(scene.time)}
                   </div>
 
@@ -219,7 +219,7 @@ const handleShare = async () => {
                       <td className="py-4 pr-4 text-slate-600">
                         {member.character}
                       </td>
-                      <td className="py-4 font-semibold text-yellow-700">
+                      <td className="py-4 font-semibold">
                         {formatTime(member.callTime)}
                       </td>
                     </tr>
