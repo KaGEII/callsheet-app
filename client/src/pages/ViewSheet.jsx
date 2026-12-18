@@ -142,20 +142,20 @@ const handleShare = async () => {
           <div className="mt-8 grid gap-5 sm:grid-cols-3">
             <div>
               <CalendarDays size={18} className="mb-2 text-yellow-300" />
-              <p className="text-xs text-slate-400">Date</p>
-              <p className="mt-1 font-medium">{formatDate(sheet.shootDate)}</p>
+              <p className="text-xs text-yellow-400">Date</p>
+              <p className="mt-1 text-white font-medium">{formatDate(sheet.shootDate)}</p>
             </div>
 
             <div>
               <MapPin size={18} className="mb-2 text-yellow-300" />
-              <p className="text-xs text-slate-400">Location</p>
-              <p className="mt-1 font-medium">{sheet.location}</p>
+              <p className="text-xs text-yellow-400">Location</p>
+              <p className="mt-1 text-white font-medium">{sheet.location}</p>
             </div>
 
             <div>
               <Clock size={18} className="mb-2 text-yellow-300" />
-              <p className="text-xs text-slate-400">General call</p>
-              <p className="mt-1 font-medium">
+              <p className="text-xs text-yellow-400">General call</p>
+              <p className="mt-1 text-white font-medium">
                 {formatTime(sheet.generalCallTime)}
               </p>
             </div>
